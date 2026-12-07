@@ -16,7 +16,7 @@ APPOINTMENT_STATUSES = {"Scheduled", "Completed", "Cancelled"}
 BILLING_STATUSES = {"Pending", "Paid"}
 BILLING_PARTIES = {"Patient", "Professor"}
 
-
+ 
 def get_db():
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row

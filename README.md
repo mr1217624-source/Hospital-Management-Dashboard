@@ -7,7 +7,7 @@ Final year project built with Python Flask, SQLite, Jinja templates, vanilla Jav
 MediCore HMS is a compact hospital management system for tracking patients, doctors, appointments, pharmacy stock, and billing. The database is initialized automatically with sample data on first run.
 
 ## Features
-
+ 
 | Module | Features |
 | --- | --- |
 | Dashboard | KPI cards, patient admission trends, revenue chart, department distribution |
